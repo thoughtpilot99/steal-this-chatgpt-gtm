@@ -265,7 +265,7 @@ After you say which fixes to make, ChatGPT can make them in your CRM, one list a
 - 3 actions for this week, each tied to a deal
 
 ### Make it run every week
-Ask ChatGPT: "Run job 11 every Monday at 8am and send me the result." ChatGPT schedules it as a task. See `scheduled/monday-pipeline-report.md`.
+Ask ChatGPT: "Run job 11 every Monday at 8am and send me the result." ChatGPT schedules it as a task. The full prompt is in the `scheduled` folder of the GitHub repo.
 
 ### What to check
 - Totals against your CRM's own dashboard the first time.

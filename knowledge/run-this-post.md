@@ -20,6 +20,7 @@ Using `my-company.md`, say in 3 lines:
 - Fits well: yes, partly or no, and the main reason.
 - What to change for my company: buyer, price, channel, size, market.
 - One reason it might not work for me.
+If a step needs something the Project rules forbid, such as collecting people from LinkedIn or sending without my yes, say so and swap in an allowed version, for example me noting commenters by hand while I read my own notifications.
 If it clearly does not fit, say so, suggest the closest version that would, and stop unless I ask you to go on.
 
 ## Step 4. Make it mine
@@ -122,7 +123,7 @@ For discovery frameworks, objection guides, call scripts, qualification methods 
 1. **The framework in plain words:** each part, what it is for, and when to use it.
 2. **Your version, filled in for your buyers:**
    - for a discovery framework: your questions, in order, with what a good and a bad answer sound like
-   - for objections: your buyers' top objections from `my-company.md`, with an answer to each
+   - for objections: the "Top 3 reasons they say no" from `my-company.md`, with an answer to each
    - for a script: your script, written to be said out loud, under 2 minutes
 3. **A one-page cheat sheet** to keep open during calls.
 4. **A practice round:** ChatGPT plays your toughest buyer for 5 minutes so you can try it. Say "practice" to start.

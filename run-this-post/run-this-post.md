@@ -18,6 +18,7 @@ Using `my-company.md`, say in 3 lines:
 - Fits well: yes, partly or no, and the main reason.
 - What to change for my company: buyer, price, channel, size, market.
 - One reason it might not work for me.
+If a step needs something the Project rules forbid, such as collecting people from LinkedIn or sending without my yes, say so and swap in an allowed version, for example me noting commenters by hand while I read my own notifications.
 If it clearly does not fit, say so, suggest the closest version that would, and stop unless I ask you to go on.
 
 ## Step 4. Make it mine

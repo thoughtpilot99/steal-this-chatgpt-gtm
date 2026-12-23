@@ -8,7 +8,7 @@ Try everything on a made-up company before you use your own data.
 
 ## Test checklist
 
-Results from our own test runs go in `results/` as they are done, one file per job, with anything private removed.
+The sample company is enough to test "Run this post" and jobs 03 and 12 (paste made-up notes or a post). Jobs 01, 02, 10 and 11 need your own connected apps, and jobs 04 to 09 need a real company and real competitors, because Brightline Close and its competitors do not exist online.
 
 A run passes when:
 - it follows the job's "What you get back" list
