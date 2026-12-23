@@ -1,4 +1,4 @@
-# Steal This GTM for ChatGPT
+# Steal This ChatGPT GTM
 
 **Steal any GTM play you see. ChatGPT runs it for your company.**
 
