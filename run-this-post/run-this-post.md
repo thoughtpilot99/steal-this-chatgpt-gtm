@@ -29,7 +29,7 @@ Rules for every deliverable:
 - Use only proof listed in `my-company.md`. Where proof would help but I have none, write [add proof here].
 - Give exact next actions with an owner (me or ChatGPT) and a day.
 
-## Step 5. Hand it to ChatGPT
+## Step 5. Point to the jobs that do the work
 End with the jobs from this Project that would do the work, for example "Job 04 can build the list for this" or "Job 06 can pull your competitor's current ads first". Offer to run the first one now.
 
 ## Step 6. What to check

@@ -6,8 +6,8 @@ Prefer one link you can open anywhere, or want to share it with your team? Build
 
 ## Steps
 1. In ChatGPT, open **GPTs**, then **Create**, then the **Configure** tab.
-2. **Name:** Hand It to ChatGPT
-3. **Description:** Turn any LinkedIn post into a plan for your company, and hand ChatGPT 12 GTM jobs. By Alex Vacca and Frontal.
+2. **Name:** Steal This GTM
+3. **Description:** Steal any GTM play you see. Turn a LinkedIn post into a plan for your company, and hand ChatGPT 12 GTM jobs. By Alex Vacca and Frontal.
 4. **Instructions:** paste everything between the two lines in `setup/project-instructions.md`.
 5. **Knowledge:** upload the 4 files in `knowledge/`: `my-company.md` (filled in), `frontal-playbook.md`, `jobs.md` and `run-this-post.md`.
 6. **Conversation starters:**

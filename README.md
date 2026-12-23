@@ -1,6 +1,8 @@
-# Hand It to ChatGPT
+# Steal This GTM for ChatGPT
 
-**Your GTM team inside ChatGPT. By Alex Vacca and [Frontal](https://frontal.so).**
+**Steal any GTM play you see. ChatGPT runs it for your company.**
+
+By Alex Vacca and [Frontal](https://frontal.so). The ChatGPT edition of [Steal This GTM](https://stealthisgtm.com).
 
 You have saved hundreds of LinkedIn strategies. How many have you actually run?
 
